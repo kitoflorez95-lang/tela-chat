@@ -7,6 +7,7 @@ export default async function handler(req, res) {
       body: req.body,
       request: req,
       onBeforeGenerateToken: async (pathname) => ({
+        access: 'private',
         allowedContentTypes: ['video/webm', 'video/mp4'],
         maximumSizeInBytes: 250 * 1024 * 1024,
         addRandomSuffix: true,
